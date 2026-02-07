@@ -31,7 +31,7 @@
     // OTHER
     "editorconfig.editorconfig",
     "Gruntfuggly.todo-tree",
-    "pflannery.vscode-versionlens",
+    "legalfina.npm-version-lens",
     "redhat.vscode-xml",
     "redhat.vscode-yaml",
     // "ryanluker.vscode-coverage-gutters",
